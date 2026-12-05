@@ -14,7 +14,7 @@
 
 - Machine learning
 - Graphics and native applications
-- Compilers and programming languages
+- Compilers
 - Low-level programming
 - Operating systems and computer architecture
 - Open source Projects
